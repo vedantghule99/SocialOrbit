@@ -1,0 +1,31 @@
+ <div class="create-post">
+
+  <!-- LEFT -->
+  <div class="create-post__left">
+
+    <!-- Post Editor -->
+    <%- include('../partial/posteditor') %>
+    <br>
+
+    <div class="options-row">
+      <!-- Platform Selector -->
+      <%- include('../partial/platformselector') %>
+
+      <!-- Scheduler window -->
+      <%- include('../partial/scheduler') %>
+    </div>
+
+    <!-- Media Upload -->
+    <%- include('../partial/mediaupload') %>
+
+    <!-- Action Buttons -->
+    <%- include('../partial/actionbutton') %>
+
+  </div>
+
+  <!-- RIGHT -->
+  <div class="create-post__right">
+    <%- include('../partial/postpreview') %>
+  </div>
+
+</div>

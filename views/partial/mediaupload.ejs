@@ -1,0 +1,30 @@
+<div class="card media-upload-card">
+  <h3 class="card__title">Media</h3>
+
+  <!-- Empty State -->
+  <button id="mediaUploadEmpty" class="media-upload-empty" type="button">
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="media-upload-icon"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" x2="12" y1="3" y2="15"/></svg>
+    <span class="media-upload-title">Upload image or video</span>
+    <span class="media-upload-subtitle">PNG, JPG, GIF, MP4 up to 50MB</span>
+  </button>
+
+  <!-- Preview State -->
+  <div id="mediaUploadPreviewContainer" class="media-upload-preview-container hidden">
+    <div class="media-preview-wrapper">
+      <!-- Image or Video will be injected here -->
+      <img id="mediaPreviewImage" class="media-preview-media hidden" alt="Upload preview" />
+      <video id="mediaPreviewVideo" class="media-preview-media hidden" controls></video>
+      
+      <button id="mediaRemoveBtn" class="media-remove-btn" type="button" aria-label="Remove media">
+        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+      </button>
+
+      <div class="media-info-badge">
+        <span id="mediaTypeIcon"></span>
+        <span id="mediaFileName" class="media-file-name"></span>
+      </div>
+    </div>
+  </div>
+
+  <input type="file" id="mediaInput" accept="image/*,video/*" class="hidden" />
+</div>

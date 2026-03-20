@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>
+    <%= title %>
+  </title>
+
+  <!-- Global CSS -->
+  <link rel="stylesheet" href="/css/createpost.css">
+  <link rel="stylesheet" href="/css/postpreview.css">
+</head>
+
+<body>
+
+  <!-- Sidebar -->
+  <%- include('../partial/sidebar') %>
+
+    <!-- Main Content Area -->
+    <div class="main">
+
+      <!-- Topbar -->
+      <%- include('../partial/topbar') %>
+
+        <!-- Dynamic Page Content -->
+        <div class="content">
+          <%- body %>
+        </div>
+
+    </div>
+
+    <!-- Global JS -->
+    <script src="/js/createpost.js"></script>
+    <script src="/js/postpreview.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,36 @@
+<div class="card">
+
+  <!-- Header -->
+  <div class="post-editor__header">
+    <h3>Compose</h3>
+
+    <div class="emoji-wrapper">
+      <button type="button" id="emoji-toggle" class="emoji-toggle" aria-label="Toggle emoji picker">emoji</button>
+
+      <div id="emojiPicker" class="emoji-picker hidden">
+        <% const emojis = ["😀","😂","❤️","🔥","👍","🎉","💡","🚀","✨","👏"]; %>
+        <% emojis.forEach(e => { %>
+          <button type="button" class="emoji-btn"><%= e %></button>
+        <% }) %>
+      </div>
+    </div>
+  </div>
+
+  <!-- Textarea -->
+  <textarea 
+    id="postContent"
+    placeholder="What's on your mind? Use #hashtags..."
+  ></textarea>
+
+  <!-- Footer -->
+  <div class="post-editor__footer">
+
+    <!-- Hashtags -->
+    <div id="hashtags"></div>
+
+    <!-- Character Count -->
+    <div id="charCount">0</div>
+
+  </div>
+
+</div>
